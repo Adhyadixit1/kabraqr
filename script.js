@@ -1,5 +1,5 @@
 const REVIEW_URL =
-  "https://www.google.com/search?q=Kabra+Eye+Hospital+Sodala+Jaipur&ludocid=16969865369933199506#lrd=0x396db4657209c5eb:0xeb8112a4cd123892,3,,,,";
+  "https://www.google.co.in/search?q=Kabra+Eye+Hospital+Sodala+Jaipur&ludocid=16969865369933199506#lrd=0x396db4657209c5eb:0xeb8112a4cd123892,3,,,,";
 
 const templateGrid = document.querySelector("#templateGrid");
 const categoryTabs = document.querySelector("#categoryTabs");
