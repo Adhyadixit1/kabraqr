@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Review Kabra Eye Hospital</title>
+    <meta
+      name="description"
+      content="Choose an optional review starter, copy it, and open Google to rate Kabra Eye Hospital."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="review-panel" aria-labelledby="page-title">
+        <div class="brand-row">
+          <div class="brand-mark" aria-hidden="true">K</div>
+          <div>
+            <p class="eyebrow">Google review helper</p>
+            <h1 id="page-title">Review Kabra Eye Hospital</h1>
+          </div>
+        </div>
+
+        <div class="rating-card" aria-label="Rating preview">
+          <span aria-hidden="true">★</span>
+          <span aria-hidden="true">★</span>
+          <span aria-hidden="true">★</span>
+          <span aria-hidden="true">★</span>
+          <span aria-hidden="true">★</span>
+        </div>
+
+        <p class="lead">
+          Choose a review starter that matches your real experience, copy it,
+          then paste or edit it when the Google review box opens.
+        </p>
+
+        <div class="picker-tools">
+          <label class="search-label" for="templateSearch">Search templates</label>
+          <input
+            id="templateSearch"
+            class="template-search"
+            type="search"
+            placeholder="Search doctor, cataract, staff, Hindi..."
+            autocomplete="off"
+          />
+          <div class="category-tabs" id="categoryTabs" aria-label="Template categories"></div>
+          <p class="template-count" id="templateCount"></p>
+        </div>
+
+        <div class="template-grid" id="templateGrid" aria-label="Review templates"></div>
+
+        <label class="review-label" for="reviewText">Your review starter</label>
+        <textarea id="reviewText" rows="5"></textarea>
+
+        <div class="actions">
+          <button class="secondary-button" id="copyButton" type="button">
+            Copy review
+          </button>
+          <a class="primary-button" id="googleReviewLink" target="_blank" rel="noopener">
+            Copy & rate on Google
+          </a>
+        </div>
+
+        <p class="note">
+          Please post only your genuine experience. You can change the text and rating before submitting on Google.
+        </p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
